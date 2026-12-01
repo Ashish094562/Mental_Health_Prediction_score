@@ -5,7 +5,7 @@ A machine learning web application that predicts a student's **mental health sco
 ## 🚀 Live Demo
 
 **Live Project:**  
-https://mental-health-prediction-score-oth9xmeky.vercel.app/
+https://mental-health-prediction-score.vercel.app/
 
 **Backend API:**  
 https://mental-health-prediction-score-0r42.onrender.com
